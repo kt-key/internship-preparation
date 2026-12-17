@@ -11,7 +11,7 @@ def main():
 
 
 def isAnagram(s: str, t: str) -> bool:
-    if len(s) == len(t):
+    if len(s) == len(t):                           #use the Counter function for faster search instead of sorting with O(NlogN)
         return sorted(s)==sorted(t)
         
     return False
